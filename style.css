@@ -1,0 +1,366 @@
+*{
+    margin: 0;
+}
+.home{
+   width: 100%; 
+   height: 700px;
+   background-image: url(./fash_images/shutterstock_1855048690\ \(2\)\ \(1\).jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.navbar .nav-link {
+  font-size: 25px;    
+  font-weight: bold;
+  color: black;
+}
+#logo{
+    width: 200px;
+    height: 120px;
+    padding-top: 5px;
+}
+#heading{
+    font-size: 60px;
+    margin-right: 80px;
+    text-align: justify;
+    font-family: "Merriweather", serif;
+    padding-top: 30px;
+    color:black;
+}
+.head{
+    display: flex;
+    justify-content: end;
+}
+
+.shopnow{
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.buton{
+    background-color:black;
+    color:white;
+    padding: 10px 50px;
+    height: 50px;
+    border: solid 1px;
+     margin-left: 220px; 
+    font-size: 20px;
+}
+
+
+.newarrival{
+   margin: 4% 8%; 
+   display: grid;
+   grid-template-columns: repeat(2,2fr);
+}
+#con{
+    font-family: "Lora", serif;
+    font-weight: 600;
+    font-style: normal;
+    color:darkslateblue;
+    font-size: 70px;
+    margin-left: 30px;
+}
+#str{
+    width: 10px;
+    height: 170px;
+    background-color:brown;
+}
+.newarr{
+    display: flex;
+}
+#par{
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.buttun{
+    color:black;
+    padding: 10px 50px;
+    height: 50px;
+    border: solid 1px;
+    font-size: 20px;
+}
+.buttun:hover {
+  background-color: #555555;
+  color: white;
+}
+#shop{
+    margin: 4% 7%; 
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+.card{
+    margin-left: 40px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05); 
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); 
+  cursor: pointer;
+}
+.card-body{
+    height: 220px;
+}
+.card-img-top{
+    height: 400px;
+}
+.card-title{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.card-text{
+     font-size: 20px;
+}
+.discar{
+    margin: 4% 4%
+}
+.carousel-item{
+    height: 700px;
+}
+#cont{
+    font-family: "Lora", serif;
+    font-weight: 600;
+    font-style: normal;
+    color:darkblue;
+    font-size: 70px;
+    margin-left: 30px;
+    padding-top: 30px;
+}
+#lastarrival{
+   margin: 4% 8%; 
+   display: grid;
+   grid-template-columns: repeat(2,2fr);
+}
+.sumwin{
+    margin: 2% 4%;
+    display: grid;
+    grid-template-columns: repeat(3,3fr);
+}
+.formal{
+     height: 500px;
+    width: 450px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.formal:hover {
+  transform: scale(1.05); 
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); 
+  cursor: pointer;
+}
+.formal>img{
+    height: 500px;
+    width: 450px;
+}
+#collec{
+    text-align: center;
+    font-size: 30px;
+    font-family:fantasy;
+    padding-top: 20px;
+}
+.customers{
+   margin: 7% 8%; 
+   display: grid;
+   grid-template-columns: repeat(2,2fr);
+}
+#conten{
+      font-family: "Lora", serif;
+    font-weight: 600;
+    font-style: normal;
+    color:navy;
+    font-size: 70px;
+    margin-left: 30px;
+    padding-top: 10px;
+}
+#para{
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-top: 30px;
+}
+.review{
+    margin: 4% 6%;
+    display: grid;
+    grid-template-columns: repeat(3,2fr);
+}
+.rev>img{
+    height: 400px;
+    width: 400px;
+}
+.comm{
+    margin: 4% 4%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+
+}
+#parc{
+     font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-top: 40px;
+}
+.form-label{
+    font-size: 20px;
+}
+.sign{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.sign-bt{
+    color:black;
+    padding: 10px 50px;
+    height: 50px;
+    border: solid 1px;
+    font-size: 20px;
+    margin-top: 15px;
+}
+.arrpara>img{
+    width: 700px;
+    height: 500px;
+}
+#foot{
+    background-color:black;
+    width: 100%;
+    margin-top: 30px;
+}
+.foot-con{
+    display: grid;
+    grid-template-columns: repeat(4,5fr);
+    padding: 10px;
+    margin-left: 20px;
+}
+.ft>a{
+    display: block;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    text-align: center;
+}
+.ft{
+    color: white;
+}
+#abo{
+    padding-bottom: 20px;
+    text-align: center;
+    color: darkgoldenrod;
+}
+ #explore{
+    height: 300px;
+    margin-left: 20px;
+    margin-top: 20px;
+} 
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+
+
+
+/* 📱 Mobile screens (up to 576px) */
+@media (max-width: 576px) {
+  #heading {
+    font-size: 32px;
+    text-align: center;
+    padding: 10px;
+  }
+  .navbar .nav-link {
+    font-size: 18px;
+  }
+  #logo {
+    width: 120px;
+    height: auto;
+  }
+  .shop {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .card {
+    width: 90% !important;
+    margin: 10px 0;
+  }
+  .newarrival, .lastarrival, .customers {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .sumwin {
+    grid-template-columns: 1fr;
+  }
+  .review {
+    grid-template-columns: 1fr;
+  }
+  .comm {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+  .arrpara > img {
+    width: 100%;
+    height: auto;
+  }
+  .foot-con {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+/* 📱 Tablets (577px - 768px) */
+@media (max-width: 768px) {
+  #heading {
+    font-size: 45px;
+    text-align: center;
+  }
+  .shop {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+  .card {
+    width: 80% !important;
+    margin: 15px auto;
+  }
+  .newarrival, .lastarrival, .customers {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 20px;
+  }
+  .sumwin {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .review {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .foot-con {
+    grid-template-columns: repeat(2, 1fr);
+    text-align: center;
+  }
+}
+
+/* 💻 Laptops (769px - 992px) */
+@media (max-width: 992px) {
+  #heading {
+    font-size: 55px;
+  }
+  .shop {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .card {
+    width: 45% !important;
+    margin: 15px;
+  }
+  .sumwin {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .review {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .foot-con {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
